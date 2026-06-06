@@ -1,0 +1,35 @@
+
+conda create chatbot_env python=3.10
+
+conda activate chatbot_env
+
+Required libraries 
+1 - tensorflow (Used for building, training, saving, and loading the neural network mode)
+2 - streamlit (Used to build the graphical user interface for the chatbot)
+3 - nltk (Used for text preprocessing tasks such as tokenization, stop-word removal, and lemmatization)
+4 - sk-learn (Used for label encoding and other machine learning utilities)
+5 - numpy (Used for numerical operations and handling input/output arrays)
+
+
+pip install streamlit tensorflow==2.15.0 nltk scikit-learn keras 
+
+pip install datasets  ==> (Used to download and load datasets directly from Hugging Face)
+
+
+** Checking Installed Package Versions **
+
+python -c "import tensorflow as tf; print(tf.__version__)"
+python -c "import keras; print(keras.__version__)"
+
+TensorFlow: 2.15.0
+
+Keras: 2.15.0
+
+
+pip install ipykernel  ==> (To use the environment within Jupyter Notebook, the following package was installed for python=3.10)
+
+
+** Running the Chatbot Interface **
+
+streamlit run app.py
+
